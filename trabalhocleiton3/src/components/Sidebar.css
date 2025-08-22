@@ -1,0 +1,14 @@
+.sidebar {
+  background-color: #c03333;
+  width: 60%;
+  height: 400px;
+  margin-right: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.sidebar-content {
+  width: 100%;
+  height: 100%;
+  background-color: #c03333;
+}

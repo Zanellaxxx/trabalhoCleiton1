@@ -1,0 +1,16 @@
+.grid-block {
+  background-color: #d47a7a;
+  width: 45%;
+  height: 180px;
+  margin: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: white;
+  box-sizing: border-box;
+}
+
+.grid-block span {
+  font-weight: bold;
+}
